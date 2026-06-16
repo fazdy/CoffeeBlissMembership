@@ -118,11 +118,6 @@ APK hasil build berada di: `app/build/outputs/apk/debug/app-debug.apk`
 5. Lihat **riwayat transaksi**.
 6. Tukar poin di halaman **Redeem Reward**.
 
-## 📸 Tangkapan Layar
-
-> Tambahkan screenshot di sini, mis. simpan ke folder `screenshots/` lalu sisipkan:
->
-> `![Home](screenshots/home.png)` · `![Member Card](screenshots/card.png)` · `![Reward](screenshots/reward.png)`
 
 ## 👤 Penulis
 
